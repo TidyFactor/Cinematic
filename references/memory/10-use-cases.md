@@ -1,5 +1,7 @@
 # 10 · Use-Case Routing Guide
 
+<!-- last-verified: 2026-12-22 -->
+
 Quick decision: identify the product type + user intent → pick the layout + media strategy.
 
 ## Fit test (run this first)

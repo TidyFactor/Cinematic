@@ -1,5 +1,7 @@
 # 04 · The Cinematic Hero (the make-or-break first impression)
 
+<!-- last-verified: 2026-12-22 -->
+
 The top of the page decides everything. **A static image + a fade-in is NOT acceptable** — it reads as "just another website" and will be rejected hard. The hero must feel alive and flow into the film below (one journey).
 
 ## Use a transparent product cutout, not a blend trick

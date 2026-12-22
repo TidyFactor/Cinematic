@@ -1,5 +1,7 @@
 # 03 · Seamless Transitions (no visible cut)
 
+<!-- last-verified: 2026-12-22 -->
+
 Goal: a continuous visual journey with **no visible cut** between stages (e.g. raw material → product forms → packaging seals → final reveal). The eye never leaves the subject.
 
 ## Rules

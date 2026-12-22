@@ -1,5 +1,7 @@
 # Memory: decision-points (Contextual Decision Layer — CDL v1.0)
 
+<!-- last-verified: 2026-12-22 -->
+
 A thin arbitration protocol for resolving high-impact luxury aesthetic and media pipeline ambiguities before generating cinematic landing pages.
 
 ---

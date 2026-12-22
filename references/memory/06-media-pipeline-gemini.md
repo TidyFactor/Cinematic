@@ -1,5 +1,7 @@
 # 06 · Media Pipeline — Google Gemini & Antigravity Native (`generate_image`)
 
+<!-- last-verified: 2026-12-22 -->
+
 This reference details the media pipeline workflow when running within **Google Antigravity** using Gemini models and the native `generate_image` tool (Nano Banana / Imagen 3).
 
 ---

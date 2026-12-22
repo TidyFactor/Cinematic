@@ -1,5 +1,7 @@
 # 07 · Two Hard Constraints for Generated Assets
 
+<!-- last-verified: 2026-12-22 -->
+
 ## 1. Modesty (for Arab / Muslim audiences) — mandatory
 Whenever people appear in/around the product (lifestyle, UGC, gatherings, iftar/Ramadan, hospitality), **any woman MUST be fully covered: an elegant hijab covering the hair, conservative long sleeves, tasteful and respectful — no skin beyond face and hands.** Put this explicitly in EVERY people prompt; non-modest output is an automatic reject.
 - Prompt snippet: *"an elegant woman wearing a MODEST hijab that fully covers her hair, with conservative long-sleeved clothing, tasteful and respectful — no skin beyond face and hands"*.

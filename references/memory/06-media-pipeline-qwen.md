@@ -1,5 +1,7 @@
 # 06 · Media Pipeline — Qwen Image + Wan
 
+<!-- last-verified: 2026-12-22 -->
+
 How to generate every asset reliably using **Qwen Image** for stills and **Wan** for video clips. Use the DashScope API, Alibaba Cloud Bailian platform, or any equivalent Qwen Image / Wan endpoint.
 
 ## Image generation — Qwen Image

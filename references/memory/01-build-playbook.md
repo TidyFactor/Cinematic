@@ -1,5 +1,7 @@
 # 01 · Cinematic Landing-Page Build Playbook
 
+<!-- last-verified: 2026-12-22 -->
+
 The proven structure + motion stack for a single-file, scroll-driven **cinematic** product landing page that feels like a luxury TV ad (Apple × Cartier / Hermès), not a website. Product-agnostic: works for any product or topic.
 
 ## Stack (single HTML file)
