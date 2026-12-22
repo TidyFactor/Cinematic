@@ -1,5 +1,7 @@
 # Memory: quality-bar (Apple x Cartier Luxury Aesthetic & Anti-Slop Gate)
 
+<!-- last-verified: 2026-12-22 -->
+
 Enforces uncompromising visual excellence, buttery 60fps canvas scrubbing, and typography rigor.
 
 ---

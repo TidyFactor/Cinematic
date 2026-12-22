@@ -1,5 +1,7 @@
 # 12 · Arabic Typography — Beyond the Default Pair
 
+<!-- last-verified: 2026-12-22 -->
+
 The locked default (`El Messiri` headings + `Tajawal` body + `Cormorant
 Garamond` Latin accents) is safe, clean, and correct for most builds — it
 stays the fallback when `brand.json` doesn't specify otherwise. This file is

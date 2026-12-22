@@ -1,0 +1,135 @@
+{
+  "manifest_schema_version": "1.1.0",
+  "skill_id": "tidyfactor-cinematic",
+  "skill_root_anchor": "self",
+  "tools": [
+    {
+      "name": "inspect_images",
+      "description": "Inspects image dimensions, aspect ratios, alpha channels, and sizes across paths or directories.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/inspect_images.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {paths}",
+        "args": [
+          { "name": "paths", "type": "string", "required": true, "description": "Image file paths or directories" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow"] },
+      "invoked_by_commands": ["media"]
+    },
+    {
+      "name": "check_alpha",
+      "description": "Verifies transparency alpha channels in PNG/WEBP image assets.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/check_alpha.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {paths}",
+        "args": [
+          { "name": "paths", "type": "string", "required": true, "description": "Image file paths or directories" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow"] },
+      "invoked_by_commands": ["media"]
+    },
+    {
+      "name": "prepare_images",
+      "description": "Converts PNG/WEBP assets into optimized JPEG assets for scroll canvas rendering.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/prepare_images.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {flags}",
+        "args": [
+          { "name": "input_dir", "type": "path", "required": false, "flag": "--input-dir" },
+          { "name": "output_dir", "type": "path", "required": false, "flag": "--output-dir" },
+          { "name": "quality", "type": "integer", "required": false, "default": 87, "flag": "--quality" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow"] },
+      "invoked_by_commands": ["media", "perf"]
+    },
+    {
+      "name": "optimize_assets",
+      "description": "Resizes and compresses image assets to stay within cinematic performance budgets.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/optimize_assets.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" --max-dim {max_dim} {inputs}",
+        "args": [
+          { "name": "inputs", "type": "string", "required": true, "description": "Input image paths" },
+          { "name": "max_dim", "type": "integer", "required": false, "default": 1200, "flag": "--max-dim" },
+          { "name": "output", "type": "path", "required": false, "flag": "--output" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow"] },
+      "invoked_by_commands": ["perf", "media"]
+    },
+    {
+      "name": "remove_backgrounds",
+      "description": "Removes backgrounds from product images to produce transparent cutouts.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/remove_backgrounds.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {inputs}",
+        "args": [
+          { "name": "inputs", "type": "string", "required": true },
+          { "name": "output", "type": "path", "required": false, "flag": "--output" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": true, "dependencies": ["Pillow", "rembg", "onnxruntime"] },
+      "invoked_by_commands": ["media"]
+    },
+    {
+      "name": "generate_transitions",
+      "description": "Interpolates numbered keyframes into a scrubbed JPEG canvas frame sequence.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/generate_transitions.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" --keyframes-dir \"{keyframes_dir}\" --output-dir \"{output_dir}\" --total-frames {total_frames} --quality {quality}",
+        "args": [
+          { "name": "keyframes_dir", "type": "path", "required": true, "flag": "--keyframes-dir" },
+          { "name": "output_dir", "type": "path", "required": false, "default": "assets/seq", "flag": "--output-dir" },
+          { "name": "src_dir", "type": "path", "required": false, "flag": "--src-dir" },
+          { "name": "total_frames", "type": "integer", "required": false, "default": 93, "flag": "--total-frames" },
+          { "name": "quality", "type": "integer", "required": false, "default": 80, "flag": "--quality" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow", "numpy"] },
+      "invoked_by_commands": ["film", "transitions"]
+    },
+    {
+      "name": "refine_assets",
+      "description": "Removes backgrounds and generates interpolated frame sequences from a cutout image.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/refine_assets.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {flags}",
+        "args": [
+          { "name": "input", "type": "path", "required": false, "flag": "--input" },
+          { "name": "output", "type": "path", "required": false, "flag": "--output" },
+          { "name": "cutout", "type": "path", "required": false, "flag": "--cutout" },
+          { "name": "seq_dir", "type": "path", "required": false, "default": "assets/seq", "flag": "--seq-dir" },
+          { "name": "count", "type": "integer", "required": false, "default": 93, "flag": "--count" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": true, "dependencies": ["Pillow", "rembg"] },
+      "invoked_by_commands": ["film", "media"]
+    },
+    {
+      "name": "create_mock_videos",
+      "description": "Creates zoomed mock MP4 clips from static hero images for local preview.",
+      "entrypoint": { "runtime": "python3", "script": "scripts/create_mock_videos.py" },
+      "invocation": {
+        "cli_pattern": "{runtime} \"{skill_root}/{script}\" {tasks} --duration {duration} --fps {fps}",
+        "args": [
+          { "name": "tasks", "type": "string", "required": true, "description": "src:dest pairs e.g. assets/hero.jpg:assets/cta.mp4" },
+          { "name": "duration", "type": "integer", "required": false, "default": 3, "flag": "--duration" },
+          { "name": "fps", "type": "integer", "required": false, "default": 24, "flag": "--fps" },
+          { "name": "zoom", "type": "string", "required": false, "default": "1.0:1.06", "flag": "--zoom" }
+        ]
+      },
+      "output": { "format": "json", "channel": "stdout" },
+      "runtime_requirements": { "isolation_recommended": false, "dependencies": ["Pillow", "opencv-python"] },
+      "invoked_by_commands": ["film", "hero"]
+    }
+  ]
+}

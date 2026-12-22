@@ -1,5 +1,7 @@
 # 06 · Media Pipeline — Nano Banana (generate_image)
 
+<!-- last-verified: 2026-12-22 -->
+
 How to generate every asset reliably via **Nano Banana**, the AI assistant's built-in `generate_image` tool. No CLI, no MCP, no uploads — just prompt the tool with a detailed description and optional reference image paths.
 
 ## How it works

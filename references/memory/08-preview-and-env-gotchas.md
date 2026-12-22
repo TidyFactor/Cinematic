@@ -1,5 +1,7 @@
 # 08 · Preview & Environment Gotchas
 
+<!-- last-verified: 2026-12-22 -->
+
 Hard-won quirks that otherwise waste hours. (Windows-flavored, but most apply anywhere.)
 
 ## Missing CLI tools — use substitutes

@@ -1,5 +1,7 @@
 # 15 · Brand Extraction (building `brand.json` FROM an existing identity)
 
+<!-- last-verified: 2026-12-22 -->
+
 `memory/11-brand-json.md` covers `brand.json` as an input — this file covers
 producing that input from something that already exists: a live site, a
 brand guideline PDF, a logo + a couple of reference photos. This is the

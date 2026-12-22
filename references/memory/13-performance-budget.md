@@ -1,5 +1,7 @@
 # 13 · Performance Budget
 
+<!-- last-verified: 2026-12-22 -->
+
 `scripts/optimize_assets.py` already resizes the hero cutout and logo. This
 file is the missing piece: an explicit, checkable budget so "optimized"
 means a number, not a feeling.

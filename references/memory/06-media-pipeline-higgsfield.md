@@ -1,5 +1,7 @@
 # 06 · Media Pipeline — Higgsfield CLI
 
+<!-- last-verified: 2026-12-22 -->
+
 How to generate every asset reliably via the `higgsfield` CLI (Higgsfield MCP / `higgsfield-generate` skill). Auth via `higgsfield auth login`; check with `higgsfield account status`.
 
 ## Model picks

@@ -1,5 +1,7 @@
 # 11 · Brand Token Integration (brand.json)
 
+<!-- last-verified: 2026-12-22 -->
+
 `brand.json` at the project root is the **single source of truth** for design tokens, voice, identity, and layout rules. It governs every surface built with this kit (and any future kits that consume it). Agents must read it **before** scaffolding any template, and override the template's hardcoded CSS variable defaults with the tokens defined here.
 
 ## Load order

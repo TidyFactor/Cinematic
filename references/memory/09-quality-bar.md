@@ -1,5 +1,7 @@
 # 09 · The Quality Bar & Pitfalls (what gets rejected)
 
+<!-- last-verified: 2026-12-22 -->
+
 The reference is **TV-commercial / Apple × Cartier / Hermès** dark-or-light luxury — not ordinary web layouts. Hold this bar.
 
 ## Standards

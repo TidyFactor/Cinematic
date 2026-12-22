@@ -1,5 +1,7 @@
 # 16 · Variants (A/B pages from one built project)
 
+<!-- last-verified: 2026-12-22 -->
+
 Reference for the `variant` command: producing a second page from an
 already-built project that shares the engine and (usually) the media assets,
 but differs on specific `brand.json` tokens, copy angle, or layout choice —

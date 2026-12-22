@@ -1,5 +1,7 @@
 # 06 · Media Pipeline Router & Selection Guide
 
+<!-- last-verified: 2026-12-22 -->
+
 How to select, setup, and run the media generation pipeline. Choose your provider from the three options below depending on your available models and interface (API, CLI, or built-in tools).
 
 ## Provider selection matrix

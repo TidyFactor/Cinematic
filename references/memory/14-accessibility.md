@@ -1,5 +1,7 @@
 # 14 · Accessibility
 
+<!-- last-verified: 2026-12-22 -->
+
 `prefers-reduced-motion` is already a non-negotiable in the locked engine
 (`SKILL.md` hard constraints). This file covers everything else that a
 scroll-hijacked, canvas-driven, image-heavy page tends to break by default.

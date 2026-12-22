@@ -1,5 +1,7 @@
 # 02 · The Scroll "Film" = a Canvas Frame-Sequence
 
+<!-- last-verified: 2026-12-22 -->
+
 The single most important technique. The hero transformation must read as one continuous, butter-smooth film tied to scroll.
 
 ## The rule

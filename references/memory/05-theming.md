@@ -1,5 +1,7 @@
 # 05 · Theming — Light vs Dark, and the Blend Trap
 
+<!-- last-verified: 2026-12-22 -->
+
 The color world follows the PRODUCT and its source photography. Decide light vs dark from the reference assets, then keep one coherent system.
 
 ## Decide the theme from the assets
